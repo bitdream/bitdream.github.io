@@ -28,6 +28,7 @@ navbar-links:
     - Pix3D: "projects/pix3d/"
 
   Word Games:
+    - Picture Crossword: "projects/picturecrossword/"
     - Crossword Daily: "https://crossworddaily.app"
     - Crossword with More Clues: "projects/easycrosswordmc/index"
     - EnglishCrossword: "projects/englishcrossword"
@@ -40,6 +41,7 @@ navbar-links:
     - MiniCrossword: "projects/minicrossword"
 
   Downloads:
+    - Picture Crossword: "https://play.google.com/store/apps/details?id=com.minikara.picture.crossword"
     - Book Sort: "https://play.google.com/store/apps/details?id=com.minikara.sort.book"
     - Duo Drop: "https://play.google.com/store/apps/details?id=com.minikara.jellylab"
     - Crossword Daily: "https://play.google.com/store/apps/details?id=com.minikara.crossword.android"
