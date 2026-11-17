@@ -1,0 +1,110 @@
+---
+layout: page
+title: Cluehaven
+subtitle: Small grids. A little escape.
+meta-title: "Cluehaven: Crossword Puzzles — Pocket Star"
+meta-description: "Meet Quill in Cluehaven: themed crossword puzzles, helpful clue nudges and illustrated Journal postcards. An offline crossword escape for Android."
+app-package: com.minikara.clue.haven
+thumbnail-img: /projects/cluehaven/icon512.png
+share-img: /projects/cluehaven/1024x500.png
+comments: false
+show-avatar: false
+tags: [crossword, word, puzzle, offline, journal]
+---
+
+<!-- Pre-launch: app-package identifies the app without generating a live Google Play sameAs link.
+     After release, verify the listing before adding android-id and a store badge.
+     Screenshots and banner reuse original Cluehaven assets; no invented gameplay images. -->
+<style>
+  .cluehaven-project { --ch-ink:#2b2536; --ch-muted:#665e70; --ch-purple:#65509f; --ch-line:#ded5e9; color:var(--ch-ink); margin-bottom:40px; }
+  .cluehaven-project * { box-sizing:border-box; }
+  .cluehaven-project h2 { font-size:1.7rem; margin:32px 0 16px; }
+  .cluehaven-project h3 { font-size:1.1rem; margin:0 0 10px; }
+  .cluehaven-project p { line-height:1.75; }
+  .cluehaven-project a { color:var(--ch-purple); text-underline-offset:3px; }
+  .cluehaven-project a:focus-visible { outline:3px solid var(--ch-purple); outline-offset:4px; }
+  .ch-banner { display:block; width:100%; height:auto; border:1px solid var(--ch-line); border-radius:18px; }
+  .ch-intro { display:flex; align-items:center; gap:14px; margin:24px 0 10px; }
+  .ch-intro img { width:64px; height:64px; border-radius:15px; }
+  .ch-intro p { margin:0; }
+  .ch-label { color:var(--ch-purple); font-size:.8rem; font-weight:700; letter-spacing:.08em; }
+  .ch-features { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; }
+  .ch-feature { padding:20px; background:#faf7ff; border:1px solid var(--ch-line); border-radius:16px; }
+  .ch-feature p { margin:0; font-size:.95rem; }
+  .ch-screens { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; }
+  .ch-screens figure { margin:0; min-width:0; }
+  .ch-screens img { display:block; width:100%; height:auto; border:1px solid var(--ch-line); border-radius:15px; box-shadow:0 6px 20px #30213c10; }
+  .ch-screens figcaption { margin-top:10px; font-size:.85rem; color:var(--ch-muted); line-height:1.5; }
+  .ch-release { margin:30px 0 20px; padding:22px; border:1px solid var(--ch-line); border-radius:16px; background:#f1ebfb; }
+  .ch-release h2 { margin:0 0 12px; font-size:1.4rem; }
+  .ch-release p { margin:8px 0; }
+  .ch-links { display:flex; flex-wrap:wrap; gap:12px 24px; padding:0; list-style:none; }
+  .ch-note { color:var(--ch-muted); font-size:.9rem; }
+  @media(max-width:600px) {
+    .ch-features { grid-template-columns:1fr; }
+    .ch-screens { grid-template-columns:1fr; max-width:300px; margin:auto; gap:28px; }
+    .ch-banner { border-radius:12px; }
+    .ch-feature { padding:18px; }
+  }
+</style>
+
+<div class="cluehaven-project">
+  <img class="ch-banner" src="/projects/cluehaven/1024x500.png" alt="Quill the wren holds a pencil beside a crossword journal and a watercolor lighthouse. Cluehaven: small grids, a little escape." width="1024" height="500" fetchpriority="high" />
+
+  <div class="ch-intro">
+    <img src="/projects/cluehaven/icon512.png" alt="Cluehaven crossword icon" width="64" height="64" />
+    <p><span class="ch-label">CROSSWORD PUZZLES FOR ANDROID</span><br />A cozy companion for your next little break.</p>
+  </div>
+  <p>Follow a clue, find a crossing letter, and let a small crossword become a little escape. Cluehaven pairs themed puzzles with illustrated chapters and Quill, a curious wren with a pencil and a helpful nudge.</p>
+
+  <h2>A crossword, and somewhere to go next</h2>
+  <div class="ch-features">
+    <section class="ch-feature" aria-labelledby="ch-grids">
+      <h3 id="ch-grids">Find your kind of grid</h3>
+      <p>Start with a mini or settle into a larger crossword. Explore food, the coast, nature, science, arts and everyday adventures, one clue at a time.</p>
+    </section>
+    <section class="ch-feature" aria-labelledby="ch-help">
+      <h3 id="ch-help">A nudge from Quill</h3>
+      <p>Ask Quill offers gentle hints and clearer wording on supported clues. Check your letters, undo an edit, or use Reveal when you need a little more help.</p>
+    </section>
+    <section class="ch-feature" aria-labelledby="ch-journal">
+      <h3 id="ch-journal">Collect little discoveries</h3>
+      <p>Selected chapters form Journal journeys. Their crosswords reveal an illustrated postcard, small discoveries and an optional final riddle. Home keeps your current journey close.</p>
+    </section>
+    <section class="ch-feature" aria-labelledby="ch-offline">
+      <h3 id="ch-offline">Make yourself at home</h3>
+      <p>Play included puzzles offline, return to saved progress, and choose Classic Paper or Modern Violet. Larger text, higher contrast and reduced motion help you find a comfortable fit.</p>
+    </section>
+  </div>
+
+  <h2>A look inside Cluehaven</h2>
+  <div class="ch-screens">
+    <figure>
+      <a href="/projects/cluehaven/screen/0.png" aria-label="Enlarge the Cluehaven crossword screenshot"><img src="/projects/cluehaven/screen/0.png" alt="A mini crossword in Modern Violet, with crossing letters, an active clue and an on-screen keyboard." width="1080" height="1920" loading="lazy" /></a>
+      <figcaption>Follow the crossings, one answer at a time.</figcaption>
+    </figure>
+    <figure>
+      <a href="/projects/cluehaven/screen/1.png" aria-label="Enlarge the Home journey screenshot"><img src="/projects/cluehaven/screen/1.png" alt="Home shows Small joys in the kitchen, one of four discoveries, a partly revealed postcard and Continue journey." width="360" height="640" loading="lazy" /></a>
+      <figcaption>Pick up the postcard journey you started.</figcaption>
+    </figure>
+    <figure>
+      <a href="/projects/cluehaven/screen/2.png" aria-label="Enlarge the Journal postcard screenshot"><img src="/projects/cluehaven/screen/2.png" alt="An earned harbor postcard with a lighthouse, five discovery stamps and original Journal notes." width="1080" height="1920" loading="lazy" /></a>
+      <figcaption>Finish a little place, and keep a memory.</figcaption>
+    </figure>
+  </div>
+  <p class="ch-note">Development gameplay previews. Final presentation may change. Tap a screenshot to enlarge it.</p>
+
+  <h2>A daily pause, even offline</h2>
+  <p>The daily pick and calendar select from the included puzzle library. No game account is required, and progress is saved on your device. Selected postcards can be shared as images after you earn them.</p>
+  <p class="ch-note">Online ads and purchases, where available, need a connection. Optional letter Reveals use your available credits first. When an ad cannot load, a short Quill tip can offer the same help.</p>
+
+  <section class="ch-release" aria-labelledby="ch-release-title">
+    <h2 id="ch-release-title">Google Play release in preparation</h2>
+    <p>Cluehaven is being prepared for its first Google Play release. A store link will be added here when it is available.</p>
+    <p>Questions or a clue that needs another look? <a href="mailto:xiliangxu@gmail.com?subject=Cluehaven">Contact Pocket Star</a>.</p>
+  </section>
+  <ul class="ch-links">
+    <li><a href="/privacy-cluehaven.html">Privacy Policy</a></li>
+    <li><a href="mailto:xiliangxu@gmail.com?subject=Cluehaven%20support">Support</a></li>
+  </ul>
+</div>

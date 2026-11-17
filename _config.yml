@@ -28,6 +28,7 @@ navbar-links:
     - Pix3D: "projects/pix3d/"
 
   Word Games:
+    - Cluehaven: "projects/cluehaven/"
     - Picture Crossword: "projects/picturecrossword/"
     - Crossword Daily: "https://crossworddaily.app"
     - Crossword with More Clues: "projects/easycrosswordmc/index"
