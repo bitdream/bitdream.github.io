@@ -3,7 +3,7 @@ layout: page
 title: "Arrow Train: Tap Puzzle"
 meta-title: "Arrow Train: Tap Puzzle — Pocket Star"
 meta-description: "Tap arrows in the right order and watch them turn into trains. Explore 600 arrow puzzle levels, Daily Dispatch, and collectible engines for Android."
-app-package: com.minikara.arrow.train
+android-id: com.minikara.arrow.train
 thumbnail-img: /projects/arrowtrain/icon512.png
 share-img: /projects/arrowtrain/1024x500.png
 show-avatar: false
@@ -20,8 +20,11 @@ tags: [arrow puzzle, logic, trains, android]
   .arrowtrain a:focus-visible, .arrowtrain video:focus-visible { outline: 3px solid var(--blue); outline-offset: 4px; }
   .arrowtrain .banner { display: block; width: 100%; height: auto; border-radius: 16px; }
   .arrowtrain .intro { display: flex; align-items: flex-start; gap: 16px; margin: 26px 0; }
-  .arrowtrain .intro img { width: 62px; height: 62px; flex: 0 0 auto; border-radius: 15px; }
+  .arrowtrain .app-icon { width: 62px; height: 62px; flex: 0 0 auto; border-radius: 15px; }
   .arrowtrain .intro p, .arrowtrain .intro h2 { margin: 0 0 0.55em; }
+  .arrowtrain .intro-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; }
+  .arrowtrain .store-link { display: inline-block; border-radius: 8px; }
+  .arrowtrain .store-link img { display: block; width: 174px; max-width: 100%; height: auto; }
   .arrowtrain .watch-link { display: inline-block; font-weight: 700; }
   .arrowtrain .screens { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
   .arrowtrain figure { margin: 0; min-width: 0; }
@@ -32,7 +35,7 @@ tags: [arrow puzzle, logic, trains, android]
   .arrowtrain .links { display: flex; flex-wrap: wrap; gap: 12px 24px; margin-top: 24px; padding: 0; list-style: none; }
   @media (max-width: 560px) {
     .arrowtrain .intro { gap: 12px; }
-    .arrowtrain .intro img { width: 48px; height: 48px; }
+    .arrowtrain .app-icon { width: 48px; height: 48px; }
     .arrowtrain .screens { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .arrowtrain .gameplay { grid-template-columns: minmax(0, 1fr); gap: 8px; }
   }
@@ -42,11 +45,16 @@ tags: [arrow puzzle, logic, trains, android]
   <img class="banner" src="{{ '/projects/arrowtrain/1024x500.png' | relative_url }}" alt="A glowing arrow leaves a puzzle grid and becomes a track for a bullet train." width="1024" height="500" fetchpriority="high">
 
   <section class="intro" aria-labelledby="train-intro">
-    <img src="{{ '/projects/arrowtrain/icon512.png' | relative_url }}" alt="" width="62" height="62">
+    <img class="app-icon" src="{{ '/projects/arrowtrain/icon512.png' | relative_url }}" alt="" width="62" height="62">
     <div>
       <h2 id="train-intro">Tap an arrow. Send a train.</h2>
       <p>In <strong>Arrow Train: Tap Puzzle</strong>, every arrow is a train waiting to depart. Tap an arrow with a clear exit and watch it transform, lay down rails, and race into a tunnel. Each departure can open a path for another train.</p>
-      <a class="watch-link" href="#gameplay">Watch the gameplay preview</a>
+      <div class="intro-actions">
+        <a class="store-link" href="https://play.google.com/store/apps/details?id={{ page.android-id }}">
+          <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get Arrow Train on Google Play">
+        </a>
+        <a class="watch-link" href="#gameplay">Watch the gameplay preview</a>
+      </div>
     </div>
   </section>
 
