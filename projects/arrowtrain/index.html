@@ -1,0 +1,89 @@
+---
+layout: page
+title: "Arrow Train: Tap Puzzle"
+meta-title: "Arrow Train: Tap Puzzle — Pocket Star"
+meta-description: "Tap arrows in the right order and watch them turn into trains. Explore 600 arrow puzzle levels, Daily Dispatch, and collectible engines for Android."
+app-package: com.minikara.arrow.train
+thumbnail-img: /projects/arrowtrain/icon512.png
+share-img: /projects/arrowtrain/1024x500.png
+show-avatar: false
+comments: false
+tags: [arrow puzzle, logic, trains, android]
+---
+
+<style>
+  .arrowtrain { --ink: #192941; --muted: #475b74; --blue: #194f8c; --line: #d6e1ee; color: var(--ink); margin-bottom: 40px; }
+  .arrowtrain h2 { margin: 32px 0 14px; font-size: clamp(1.5rem, 4vw, 2rem); line-height: 1.2; }
+  .arrowtrain h2:first-child { margin-top: 0; }
+  .arrowtrain p { line-height: 1.65; }
+  .arrowtrain a { color: var(--blue); text-underline-offset: 0.17em; }
+  .arrowtrain a:focus-visible, .arrowtrain video:focus-visible { outline: 3px solid var(--blue); outline-offset: 4px; }
+  .arrowtrain .banner { display: block; width: 100%; height: auto; border-radius: 16px; }
+  .arrowtrain .intro { display: flex; align-items: flex-start; gap: 16px; margin: 26px 0; }
+  .arrowtrain .intro img { width: 62px; height: 62px; flex: 0 0 auto; border-radius: 15px; }
+  .arrowtrain .intro p, .arrowtrain .intro h2 { margin: 0 0 0.55em; }
+  .arrowtrain .watch-link { display: inline-block; font-weight: 700; }
+  .arrowtrain .screens { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+  .arrowtrain figure { margin: 0; min-width: 0; }
+  .arrowtrain figure img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 14px; }
+  .arrowtrain figcaption { margin-top: 8px; color: var(--muted); font-size: 0.9rem; line-height: 1.45; }
+  .arrowtrain .gameplay { display: grid; grid-template-columns: minmax(0, 1fr) minmax(180px, 230px); align-items: center; gap: 26px; margin-top: 34px; padding: 20px; border: 1px solid var(--line); border-radius: 16px; background: #f2f6fb; scroll-margin-top: 80px; }
+  .arrowtrain video { display: block; width: 100%; max-width: 230px; height: auto; aspect-ratio: 9 / 16; margin-inline: auto; border-radius: 12px; background: #132340; }
+  .arrowtrain .links { display: flex; flex-wrap: wrap; gap: 12px 24px; margin-top: 24px; padding: 0; list-style: none; }
+  @media (max-width: 560px) {
+    .arrowtrain .intro { gap: 12px; }
+    .arrowtrain .intro img { width: 48px; height: 48px; }
+    .arrowtrain .screens { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .arrowtrain .gameplay { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  }
+</style>
+
+<div class="arrowtrain">
+  <img class="banner" src="{{ '/projects/arrowtrain/1024x500.png' | relative_url }}" alt="A glowing arrow leaves a puzzle grid and becomes a track for a bullet train." width="1024" height="500" fetchpriority="high">
+
+  <section class="intro" aria-labelledby="train-intro">
+    <img src="{{ '/projects/arrowtrain/icon512.png' | relative_url }}" alt="" width="62" height="62">
+    <div>
+      <h2 id="train-intro">Tap an arrow. Send a train.</h2>
+      <p>In <strong>Arrow Train: Tap Puzzle</strong>, every arrow is a train waiting to depart. Tap an arrow with a clear exit and watch it transform, lay down rails, and race into a tunnel. Each departure can open a path for another train.</p>
+      <a class="watch-link" href="#gameplay">Watch the gameplay preview</a>
+    </div>
+  </section>
+
+  <section aria-labelledby="train-features">
+    <h2 id="train-features">600 levels and a daily puzzle</h2>
+    <p>Learn the tap order on compact boards, then work through larger arrow mazes. A blocked move costs a heart. Clear every route without a mistake to earn a perfect ticket. The optional Grid helper shows exit paths, and hints highlight a train that can leave.</p>
+    <p>Try a fresh <strong>Daily Dispatch</strong> puzzle, revisit earlier challenges on the calendar, and unlock engines and choose a background in your Train Shed. Your story progress stays on your device, so you can return to your last level without an account.</p>
+    <div class="screens">
+      <figure>
+        <a href="{{ '/projects/arrowtrain/screen/departure.png' | relative_url }}"><img src="{{ '/projects/arrowtrain/screen/departure.png' | relative_url }}" alt="A bullet train leaves Junction Express while other arrows wait." width="1080" height="1920" loading="lazy"></a>
+        <figcaption>Find a clear exit and send the train on its way.</figcaption>
+      </figure>
+      <figure>
+        <a href="{{ '/projects/arrowtrain/screen/grid-helper.png' | relative_url }}"><img src="{{ '/projects/arrowtrain/screen/grid-helper.png' | relative_url }}" alt="Dotted exit paths appear beside cyan arrows on a dark purple board." width="1080" height="1920" loading="lazy"></a>
+        <figcaption>Use the Grid helper to trace exit paths.</figcaption>
+      </figure>
+      <figure>
+        <a href="{{ '/projects/arrowtrain/screen/steam-loco.png' | relative_url }}"><img src="{{ '/projects/arrowtrain/screen/steam-loco.png' | relative_url }}" alt="A red steam locomotive arrives at the station during a train unlock." width="1080" height="1920" loading="lazy"></a>
+        <figcaption>Collect engines as you clear story levels.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="gameplay" id="gameplay" aria-labelledby="train-preview">
+    <div>
+      <h2 id="train-preview">Gameplay preview</h2>
+      <p>See a train leave the junction, watch the Grid helper in action, and catch a steam locomotive arriving at the station.</p>
+    </div>
+    <video controls playsinline preload="none" width="1080" height="1920" poster="{{ '/projects/arrowtrain/screen/departure.png' | relative_url }}" aria-label="Arrow Train gameplay trailer">
+      <source src="{{ '/projects/arrowtrain/gameplay.mp4' | relative_url }}" type="video/mp4">
+      <track src="{{ '/projects/arrowtrain/gameplay.en.vtt' | relative_url }}" kind="captions" srclang="en" label="English">
+      <a href="{{ '/projects/arrowtrain/gameplay.mp4' | relative_url }}">Open the gameplay video</a>
+    </video>
+  </section>
+
+  <ul class="links" aria-label="Game information">
+    <li><a href="{{ '/privacy-arrow-train.html' | relative_url }}">Privacy Policy</a></li>
+    <li><a href="mailto:xiliangxu@gmail.com?subject=Arrow%20Train%20support">Contact Pocket Star</a></li>
+  </ul>
+</div>

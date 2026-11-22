@@ -18,6 +18,7 @@ navbar-links:
   About Us: "aboutme"
   Xshots: "projects/xshots/"
   Casual Games:
+    - Arrow Train: "projects/arrowtrain/"
     - Book Sort: "projects/booksort/"
     - Duo Drop: "projects/duodrop/"
     - Mahjong Tutorial: "beginner.htm"

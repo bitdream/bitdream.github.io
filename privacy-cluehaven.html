@@ -41,7 +41,7 @@
         Android package: <code>com.minikara.clue.haven</code><br />
         Developer: <strong>Pocket Star</strong><br />
         Effective date: <time datetime="2026-11-17">17 November 2026</time><br />
-        Last updated: <time datetime="2026-11-17">17 November 2026</time></p>
+        Last updated: <time datetime="2026-11-21">21 November 2026</time></p>
     </header>
 
     <section aria-labelledby="overview">
@@ -77,18 +77,18 @@
 
     <section aria-labelledby="analytics">
       <h2 id="analytics">3. Optional gameplay analytics</h2>
-      <p>Where available, <strong>Google Analytics for Firebase</strong> helps us understand puzzle difficulty, assistance use and which journeys players enjoy. <strong>Gameplay analytics is off by default.</strong> You can choose whether to enable it in <strong>Settings → Gameplay analytics</strong>. This choice is separate from advertising privacy choices.</p>
+      <p>Where available, <strong>Google Analytics for Firebase</strong> helps us understand puzzle difficulty, assistance use and which journeys players enjoy. <strong>Starting with version 0.32.7, gameplay analytics is on by default if you have no saved choice.</strong> You can turn it off or back on in <strong>Settings → Gameplay analytics</strong>. This choice applies to gameplay analytics.</p>
       <p>Our gameplay events can include puzzle, chapter and postcard identifiers; grid size and play route; puzzle starts, completions and exits; active solve time and completion percentage; Check, Reveal and Quill-help use; Journal invitation choices; entry into a journey from Home; and whether a postcard sharing menu opened. An opened sharing menu is not confirmation that an image was sent.</p>
       <p>We leave entered letters, clue and answer text, feedback notes, personal postcard messages, recipients, email addresses and purchase tokens out of these custom events. We do not set your name or email address as an analytics user ID.</p>
-      <p>When enabled, Firebase can also process automatically collected app and device information, app-instance identifiers, sessions, usage events and approximate location derived from connection information. Such identifiers distinguish installations and do not make the information completely anonymous. The current Android App disables advertising-ID collection and does not grant Firebase consent to use analytics data for advertising storage or personalization.</p>
-      <p>Turning gameplay analytics off stops new gameplay-analytics collection and resets analytics data on this device. It does not automatically delete reports already sent to Google. We do not queue custom events before you enable analytics or replay your earlier puzzle completions.</p>
+      <p>When enabled, Firebase can also process automatically collected app and device information, app-instance identifiers, sessions, usage events and approximate location derived from connection information. Such identifiers distinguish installations and do not make the information completely anonymous. Firebase advertising ID collection is disabled. The App denies Firebase consent for advertising storage and personalization.</p>
+      <p>Turning gameplay analytics off stops new gameplay-analytics collection and resets analytics data on this device. It does not automatically delete reports already sent to Google. We skip custom events while analytics is off and do not replay earlier puzzle completions.</p>
       <p>Learn more: <a href="https://firebase.google.com/support/privacy">Privacy and security in Firebase</a> and <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
     </section>
 
     <section aria-labelledby="advertising">
       <h2 id="advertising">4. Advertising and local Quill tips</h2>
-      <p>Versions with advertising enabled use <strong>Google AdMob</strong> for browse-screen banners, intermissions between puzzles and optional rewarded ads for a letter Reveal. Google may ask for advertising privacy choices through its consent form. Where required, you can revisit them under <strong>Settings → Ads &amp; game tips → Ad privacy choices</strong>.</p>
-      <p>For advertising, measurement and fraud prevention, Google and its service partners may process IP addresses and approximate location derived from them, app and device information, ad interactions such as views and taps, diagnostic information, app-set identifiers, advertising identifiers where available and permitted, and other applicable device or account identifiers. The current Android App excludes the Advertising ID permission. This does not mean that all identifier processing is blocked; availability also depends on your Android version, device settings and Google services.</p>
+      <p>Versions with advertising enabled use <strong>Google AdMob</strong> for browse-screen banners, intermissions between puzzles and optional rewarded ads for a letter Reveal.</p>
+      <p>For advertising, measurement and fraud prevention, Google and its service partners may process IP addresses and approximate location derived from them, app and device information, ad interactions such as views and taps, diagnostic information, app-set identifiers, advertising identifiers where available and permitted, and other applicable device or account identifiers. The Android build with AdMob declares the Advertising ID permission. You can reset or delete the advertising ID in Android privacy settings. Availability depends on your Android version, settings and Google services.</p>
       <p>If an ad is unavailable, the App can show an authored Quill tip instead. The local tip itself does not send its content to an advertising service. An earlier attempt to request an ad may already have contacted Google. Development versions may request Google test ads, which can still contact Google's services.</p>
       <p>Where available, <strong>Quiet Play</strong> removes banners and automatic intermissions. Optional rewarded ads remain available. Quiet Play does not switch off gameplay analytics; use the separate analytics choice for that.</p>
       <p>More information: <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">AdMob data disclosures</a>, <a href="https://policies.google.com/technologies/ads">Google advertising technologies</a> and <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from apps using its services</a>.</p>
@@ -131,7 +131,7 @@
     <section aria-labelledby="choices">
       <h2 id="choices">10. Your choices and data requests</h2>
       <ul>
-        <li>Leave gameplay analytics off, or switch it off in Settings where that option is available.</li>
+        <li>Switch gameplay analytics off in Settings where that option is available.</li>
         <li>Use Google's advertising form and the App's Ad privacy choices entry where available. Android and Google settings also provide advertising controls.</li>
         <li>Choose whether to watch a rewarded ad, send feedback or share a postcard.</li>
         <li>Clear local feedback using the App's feedback controls.</li>
