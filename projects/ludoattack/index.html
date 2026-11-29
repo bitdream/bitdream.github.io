@@ -1,0 +1,110 @@
+---
+layout: page
+title: "Ludo Attack: Dice and Board"
+meta-title: "Ludo Attack: Dice and Board — Pocket Star"
+meta-description: "Roll the dice, knock rivals back home and clear 120 Ludo levels across 12 themed worlds. A single-player board game for Android, playable offline."
+android-id: com.minikara.ludo
+thumbnail-img: /projects/ludoattack/icon512.png
+share-img: /projects/ludoattack/1024x500.png
+show-avatar: false
+comments: false
+tags: [ludo, dice, board game, android]
+---
+
+<style>
+  .ludoattack { --ink: #192941; --muted: #475b74; --blue: #1d5fb0; --line: #d6e1ee; color: var(--ink); margin-bottom: 40px; }
+  .ludoattack h2 { margin: 32px 0 14px; font-size: clamp(1.5rem, 4vw, 2rem); line-height: 1.2; }
+  .ludoattack h2:first-child { margin-top: 0; }
+  .ludoattack p { line-height: 1.65; }
+  .ludoattack a { color: var(--blue); text-underline-offset: 0.17em; }
+  .ludoattack a:focus-visible, .ludoattack video:focus-visible { outline: 3px solid var(--blue); outline-offset: 4px; }
+  .ludoattack .banner { display: block; width: 100%; height: auto; border-radius: 16px; }
+  .ludoattack .intro { display: flex; align-items: flex-start; gap: 16px; margin: 26px 0; }
+  .ludoattack .app-icon { width: 62px; height: 62px; flex: 0 0 auto; border-radius: 15px; }
+  .ludoattack .intro p, .ludoattack .intro h2 { margin: 0 0 0.55em; }
+  .ludoattack .intro-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; }
+  .ludoattack .store-link { display: inline-block; border-radius: 8px; }
+  .ludoattack .store-link img { display: block; width: 174px; max-width: 100%; height: auto; }
+  .ludoattack .watch-link { display: inline-block; font-weight: 700; }
+  .ludoattack .screens { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+  .ludoattack figure { margin: 0; min-width: 0; }
+  .ludoattack figure img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 14px; }
+  .ludoattack figcaption { margin-top: 8px; color: var(--muted); font-size: 0.9rem; line-height: 1.45; }
+  .ludoattack .gameplay { display: grid; grid-template-columns: minmax(0, 1fr) minmax(180px, 230px); align-items: center; gap: 26px; margin-top: 34px; padding: 20px; border: 1px solid var(--line); border-radius: 16px; background: #f2f6fb; scroll-margin-top: 80px; }
+  .ludoattack video { display: block; width: 100%; max-width: 230px; height: auto; aspect-ratio: 9 / 16; margin-inline: auto; border-radius: 12px; background: #132340; }
+  .ludoattack .links { display: flex; flex-wrap: wrap; gap: 12px 24px; margin-top: 24px; padding: 0; list-style: none; }
+  @media (max-width: 560px) {
+    .ludoattack .intro { gap: 12px; }
+    .ludoattack .app-icon { width: 48px; height: 48px; }
+    .ludoattack .screens { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .ludoattack .gameplay { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  }
+</style>
+
+<div class="ludoattack">
+  <img class="banner" src="{{ '/projects/ludoattack/1024x500.png' | relative_url }}" alt="A blue pawn with wings races a red pawn along a winding board, past a tumbling die. Ludo Attack: Dice and Board." width="1024" height="500" fetchpriority="high">
+
+  <section class="intro" aria-labelledby="ludo-intro">
+    <img class="app-icon" src="{{ '/projects/ludoattack/icon512.png' | relative_url }}" alt="" width="62" height="62">
+    <div>
+      <h2 id="ludo-intro">Roll the dice. Knock them home.</h2>
+      <p><strong>Ludo Attack: Dice and Board</strong> is the classic race you know, played on a new board every level. Roll to leave the base, land on a rival to send them back, and bring all your pawns home first. The dice are fair on every roll.</p>
+      <div class="intro-actions">
+        <a class="store-link" href="https://play.google.com/store/apps/details?id={{ page.android-id }}">
+          <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get Ludo Attack on Google Play">
+        </a>
+        <a class="watch-link" href="#gameplay">Watch the gameplay preview</a>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ludo-features">
+    <h2 id="ludo-features">120 levels, 12 themed worlds</h2>
+    <p>Start on a short meadow track, then wind through deserts, beaches, snow, candy hills, autumn woods, volcanoes, space, jungle ruins, blossom gardens, a cloud kingdom and a pumpkin hollow. Each world has its own look, and clearing one unlocks a pawn skin.</p>
+    <p>Special pawns change the race: Wings move one extra space, a Joker can move any number up to your roll, and a Knight’s armor blocks the first knock-back. Dash tiles rush you ahead, portals warp you across the board, and stars, shields and crates add a choice to every turn. One new idea shows up at a time, so it stays easy to learn.</p>
+    <p>Progress stays on your device. You can play offline, with no account.</p>
+    <div class="screens">
+      <figure>
+        <a href="{{ '/projects/ludoattack/screen/knock.png' | relative_url }}"><img src="{{ '/projects/ludoattack/screen/knock.png' | relative_url }}" alt="A pumpkin-hollow board where a blue pawn is about to knock a red pawn back home." width="1080" height="1920" loading="lazy"></a>
+        <figcaption>Land on a rival and send them back to the start.</figcaption>
+      </figure>
+      <figure>
+        <a href="{{ '/projects/ludoattack/screen/worlds.png' | relative_url }}"><img src="{{ '/projects/ludoattack/screen/worlds.png' | relative_url }}" alt="Four boards side by side: clouds, a tropical beach, outer space and a candy kingdom." width="1080" height="1920" loading="lazy"></a>
+        <figcaption>A different board and backdrop in every world.</figcaption>
+      </figure>
+      <figure>
+        <a href="{{ '/projects/ludoattack/screen/pawns.png' | relative_url }}"><img src="{{ '/projects/ludoattack/screen/pawns.png' | relative_url }}" alt="Winged and jester-hatted pawns on a jungle ruin board." width="1080" height="1920" loading="lazy"></a>
+        <figcaption>Wings, Joker and Knight pawns turn a roll around.</figcaption>
+      </figure>
+      <figure>
+        <a href="{{ '/projects/ludoattack/screen/tiles.png' | relative_url }}"><img src="{{ '/projects/ludoattack/screen/tiles.png' | relative_url }}" alt="A volcano board with dash, portal and boost tiles." width="1080" height="1920" loading="lazy"></a>
+        <figcaption>Dash, portal and boost tiles change the race.</figcaption>
+      </figure>
+      <figure>
+        <a href="{{ '/projects/ludoattack/screen/levels.png' | relative_url }}"><img src="{{ '/projects/ludoattack/screen/levels.png' | relative_url }}" alt="A world map of level nodes winding over a candy backdrop." width="1080" height="1920" loading="lazy"></a>
+        <figcaption>Climb 120 levels on the world map.</figcaption>
+      </figure>
+      <figure>
+        <a href="{{ '/projects/ludoattack/screen/skins.png' | relative_url }}"><img src="{{ '/projects/ludoattack/screen/skins.png' | relative_url }}" alt="A pawn skin collection with blue, green, yellow and purple pawns." width="1080" height="1920" loading="lazy"></a>
+        <figcaption>Collect a pawn skin from every world.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="gameplay" id="gameplay" aria-labelledby="ludo-preview">
+    <div>
+      <h2 id="ludo-preview">Gameplay preview</h2>
+      <p>Watch a pawn rush ahead and knock a rival home, then see themed boards, special tiles and the coins you win for clearing a level.</p>
+    </div>
+    <video controls playsinline preload="none" width="1080" height="1920" poster="{{ '/projects/ludoattack/screen/knock.png' | relative_url }}" aria-label="Ludo Attack gameplay trailer">
+      <source src="{{ '/projects/ludoattack/gameplay.mp4' | relative_url }}" type="video/mp4">
+      <track src="{{ '/projects/ludoattack/gameplay.en.vtt' | relative_url }}" kind="captions" srclang="en" label="English">
+      <a href="{{ '/projects/ludoattack/gameplay.mp4' | relative_url }}">Open the gameplay video</a>
+    </video>
+  </section>
+
+  <ul class="links" aria-label="Game information">
+    <li><a href="{{ '/privacy-ludo-attack.html' | relative_url }}">Privacy Policy</a></li>
+    <li><a href="mailto:xiliangxu@gmail.com?subject=Ludo%20Attack%20support">Contact Pocket Star</a></li>
+  </ul>
+</div>
