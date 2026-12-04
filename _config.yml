@@ -30,6 +30,7 @@ navbar-links:
     - Pix3D: "projects/pix3d/"
 
   Word Games:
+    - Arrowword Daily: "projects/arrowworddaily/"
     - Cluehaven: "projects/cluehaven/"
     - Picture Crossword: "projects/picturecrossword/"
     - Crossword Daily: "https://crossworddaily.app"
@@ -44,6 +45,7 @@ navbar-links:
     - MiniCrossword: "projects/minicrossword"
 
   Downloads:
+    - Arrowword Daily: "https://play.google.com/store/apps/details?id=com.minikara.arrowword.daily"
     - Picture Crossword: "https://play.google.com/store/apps/details?id=com.minikara.picture.crossword"
     - Book Sort: "https://play.google.com/store/apps/details?id=com.minikara.sort.book"
     - Duo Drop: "https://play.google.com/store/apps/details?id=com.minikara.jellylab"

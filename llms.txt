@@ -10,6 +10,7 @@
 
 ## Word and crossword apps
 
+- [Arrowword Daily-Mini Crossword](https://minikara.com/projects/arrowworddaily/): Scandinavian arrow word puzzles. Clues sit inside the grid and an arrow points to the answer. 1,000 levels and a new mini crossword every day. [Google Play](https://play.google.com/store/apps/details?id=com.minikara.arrowword.daily)
 - [Crossword Daily](https://crossworddaily.app): Downloads and plays daily crosswords from many publishers (NYT-style, Universal, WSJ, LA Times, cryptics and more). An alternative to Shortyz. [Google Play](https://play.google.com/store/apps/details?id=com.minikara.crossword.android), [App Store](https://apps.apple.com/us/app/crossword-daily-word-puzzle/id1328365094)
 - [Easy Crossword](https://minikara.com/projects/easycrossword/easy-crossword): Quick, simple, free crosswords for beginners.
 - [Easy Crossword with More Clues](https://minikara.com/projects/easycrosswordmc/index): Beginner-friendly crosswords with extra clues for each answer, designed for English learners (ESL).

@@ -1,0 +1,119 @@
+---
+layout: page
+title: "Arrowword Daily-Mini Crossword"
+meta-title: "Arrowword Daily-Mini Crossword — Pocket Star"
+meta-description: "Scandinavian arrow word puzzles with big, clear clues, 1,000 levels and a new mini crossword every day. Play offline on Android."
+android-id: com.minikara.arrowword.daily
+thumbnail-img: /projects/arrowworddaily/icon512.png
+share-img: /projects/arrowworddaily/1024x500.png
+show-avatar: false
+comments: false
+tags: [arrow word, crossword, word puzzle, android]
+---
+
+<style>
+  .arrowword { --ink: #192941; --muted: #475b74; --blue: #1e46a8; --line: #d6e1ee; color: var(--ink); margin-bottom: 40px; }
+  .arrowword h2 { margin: 32px 0 14px; font-size: clamp(1.5rem, 4vw, 2rem); line-height: 1.2; }
+  .arrowword h2:first-child { margin-top: 0; }
+  .arrowword p { line-height: 1.65; }
+  .arrowword a { color: var(--blue); text-underline-offset: 0.17em; }
+  .arrowword a:focus-visible, .arrowword video:focus-visible { outline: 3px solid var(--blue); outline-offset: 4px; }
+  .arrowword .banner { display: block; width: 100%; height: auto; border-radius: 16px; }
+  .arrowword .intro { display: flex; align-items: flex-start; gap: 16px; margin: 26px 0; }
+  .arrowword .app-icon { width: 62px; height: 62px; flex: 0 0 auto; border-radius: 15px; }
+  .arrowword .intro p, .arrowword .intro h2 { margin: 0 0 0.55em; }
+  .arrowword .intro-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; }
+  .arrowword .store-link { display: inline-block; border-radius: 8px; }
+  .arrowword .store-link img { display: block; width: 174px; max-width: 100%; height: auto; }
+  .arrowword .watch-link { display: inline-block; font-weight: 700; }
+  .arrowword .screens { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+  .arrowword figure { margin: 0; min-width: 0; }
+  .arrowword figure img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 14px; }
+  .arrowword figcaption { margin-top: 8px; color: var(--muted); font-size: 0.9rem; line-height: 1.45; }
+  .arrowword .gameplay { display: grid; grid-template-columns: minmax(0, 1fr) minmax(180px, 230px); align-items: center; gap: 26px; margin-top: 34px; padding: 20px; border: 1px solid var(--line); border-radius: 16px; background: #f2f6fb; scroll-margin-top: 80px; }
+  .arrowword video { display: block; width: 100%; max-width: 230px; height: auto; aspect-ratio: 9 / 16; margin-inline: auto; border-radius: 12px; background: #1e46a8; }
+  .arrowword .links { display: flex; flex-wrap: wrap; gap: 12px 24px; margin-top: 24px; padding: 0; list-style: none; }
+  @media (max-width: 760px) {
+    .arrowword .screens { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 560px) {
+    .arrowword .intro { gap: 12px; }
+    .arrowword .app-icon { width: 48px; height: 48px; }
+    .arrowword .gameplay { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  }
+</style>
+
+<div class="arrowword">
+  <img class="banner" src="{{ '/projects/arrowworddaily/1024x500.png' | relative_url }}" alt="The Arrowword Daily icon beside a tilted crossword grid, with clues inside the squares and blue letters filling TOTALLY and SLIDING." width="1024" height="500" fetchpriority="high">
+
+  <section class="intro" aria-labelledby="arrowword-intro">
+    <img class="app-icon" src="{{ '/projects/arrowworddaily/icon512.png' | relative_url }}" alt="" width="62" height="62">
+    <div>
+      <h2 id="arrowword-intro">Follow the arrow. Fill the word.</h2>
+      <p><strong>Arrowword Daily-Mini Crossword</strong> is the classic Scandinavian crossword, made for a phone. Every clue sits inside the grid, and a small arrow points to where the answer goes. No numbered lists, and no flipping back and forth.</p>
+      <div class="intro-actions">
+        <a class="store-link" href="https://play.google.com/store/apps/details?id={{ page.android-id }}">
+          <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get Arrowword Daily on Google Play">
+        </a>
+        <a class="watch-link" href="#gameplay">Watch the gameplay preview</a>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="arrowword-features">
+    <h2 id="arrowword-features">1,000 puzzles and a new grid every day</h2>
+    <p>Grids run from 5×5 to 8×8, so a puzzle takes a few minutes. Clues stay large, and you can zoom in when you want them bigger. Start with short words, then move through Easy, Medium, Hard and Expert. A hint reveals one letter when a clue has you stuck. There is no timer.</p>
+    <p>A new daily crossword is waiting each morning. Every finished grid earns stars, and filling the bar unlocks one of 25 badges. The same stars count in the weekly tournament. Dark mode is there for night puzzling, and your progress stays on your device, so you can play offline with no account.</p>
+    <div class="screens">
+      <figure>
+        <a href="{{ '/projects/arrowworddaily/screen/arrow.png' | relative_url }}"><img src="{{ '/projects/arrowworddaily/screen/arrow.png' | relative_url }}" alt="A small grid with one clue and its answer enlarged: the arrow in the clue square points at the word." width="1080" height="1920" loading="lazy"></a>
+        <figcaption>The arrow in each clue shows where the answer goes.</figcaption>
+      </figure>
+      <figure>
+        <a href="{{ '/projects/arrowworddaily/screen/zoom.png' | relative_url }}"><img src="{{ '/projects/arrowworddaily/screen/zoom.png' | relative_url }}" alt="A zoomed crossword with large clue text and a ring around the magnifier button." width="1080" height="1920" loading="lazy"></a>
+        <figcaption>Zoom in when you want the clues bigger.</figcaption>
+      </figure>
+      <figure>
+        <a href="{{ '/projects/arrowworddaily/screen/daily.png' | relative_url }}"><img src="{{ '/projects/arrowworddaily/screen/daily.png' | relative_url }}" alt="The home screen, marked 1,000+ levels and a new grid every day." width="1080" height="1920" loading="lazy"></a>
+        <figcaption>Play through 1,000 levels, plus a daily grid.</figcaption>
+      </figure>
+      <figure>
+        <a href="{{ '/projects/arrowworddaily/screen/hint.png' | relative_url }}"><img src="{{ '/projects/arrowworddaily/screen/hint.png' | relative_url }}" alt="A partly solved grid with a ring around the hint button on the keyboard." width="1080" height="1920" loading="lazy"></a>
+        <figcaption>A hint reveals one letter.</figcaption>
+      </figure>
+      <figure>
+        <a href="{{ '/projects/arrowworddaily/screen/expert.png' | relative_url }}"><img src="{{ '/projects/arrowworddaily/screen/expert.png' | relative_url }}" alt="A dense expert grid, captioned from easy to expert, 5 by 5 to 8 by 8." width="1080" height="1920" loading="lazy"></a>
+        <figcaption>Grids grow from 5×5 to 8×8.</figcaption>
+      </figure>
+      <figure>
+        <a href="{{ '/projects/arrowworddaily/screen/badges.png' | relative_url }}"><img src="{{ '/projects/arrowworddaily/screen/badges.png' | relative_url }}" alt="The win screen with earned stars and a badge, marked 25 badges." width="1080" height="1920" loading="lazy"></a>
+        <figcaption>Earn stars and collect 25 badges.</figcaption>
+      </figure>
+      <figure>
+        <a href="{{ '/projects/arrowworddaily/screen/tournament.png' | relative_url }}"><img src="{{ '/projects/arrowworddaily/screen/tournament.png' | relative_url }}" alt="A weekly ranking list of players ordered by stars." width="1080" height="1920" loading="lazy"></a>
+        <figcaption>Climb the weekly ranking.</figcaption>
+      </figure>
+      <figure>
+        <a href="{{ '/projects/arrowworddaily/screen/dark.png' | relative_url }}"><img src="{{ '/projects/arrowworddaily/screen/dark.png' | relative_url }}" alt="The same crossword in a dark theme, for playing at night." width="1080" height="1920" loading="lazy"></a>
+        <figcaption>Dark mode for night puzzling.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="gameplay" id="gameplay" aria-labelledby="arrowword-preview">
+    <div>
+      <h2 id="arrowword-preview">Gameplay preview</h2>
+      <p>Watch a word fill in along its arrow, a hint reveal a letter, and the stars and badge you earn for finishing a grid.</p>
+    </div>
+    <video controls playsinline preload="none" width="1080" height="1920" poster="{{ '/projects/arrowworddaily/screen/arrow.png' | relative_url }}" aria-label="Arrowword Daily gameplay trailer">
+      <source src="{{ '/projects/arrowworddaily/gameplay.mp4' | relative_url }}" type="video/mp4">
+      <track src="{{ '/projects/arrowworddaily/gameplay.en.vtt' | relative_url }}" kind="captions" srclang="en" label="English">
+      <a href="{{ '/projects/arrowworddaily/gameplay.mp4' | relative_url }}">Open the gameplay video</a>
+    </video>
+  </section>
+
+  <ul class="links" aria-label="Game information">
+    <li><a href="{{ '/privacy-arrowword-daily.html' | relative_url }}">Privacy Policy</a></li>
+    <li><a href="mailto:xiliangxu@gmail.com?subject=Arrowword%20Daily%20support">Contact Pocket Star</a></li>
+  </ul>
+</div>
