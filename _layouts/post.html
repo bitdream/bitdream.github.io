@@ -33,6 +33,7 @@ layout: base
 
       <article role="main" class="blog-post">
         {{ content }}
+        {% if page.tags contains 'Tutorial' %}{% unless page.url contains 'account-deleting' %}<p><a href="{{ '/projects/crossworddaily/#try-a-clue' | relative_url }}">Put this lesson to work in Crossword Daily. Try one clue →</a></p>{% endunless %}{% endif %}
       </article>
 
       {% if page.tags.size > 0 %}

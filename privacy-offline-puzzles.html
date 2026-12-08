@@ -78,7 +78,7 @@
         Package: <code>com.minikara.puzzlepack.offline</code><br />
         Developer: <strong>Pocket Star</strong><br />
         Effective date: <strong>2026-10-11</strong><br />
-        Last updated: <strong>2026-10-19</strong>
+        Last updated: <strong>2026-12-05</strong>
       </p>
     </header>
 
@@ -127,8 +127,13 @@
         or any free text. Firebase Analytics does not collect the Advertising ID.
       </p>
       <p>
-        Turning off <strong>Share anonymous usage stats</strong> stops the App from sending new events.
-        It does not delete events that were already sent.
+        On Android, the same switch sends crash reports to <strong>Firebase Crashlytics</strong>.
+        A report includes the crash stack, device model, operating system version, and app version.
+        It does not include your name, email address, or what you typed into a puzzle.
+      </p>
+      <p>
+        Turning off <strong>Share anonymous usage stats</strong> stops the App from sending new events and new crash reports.
+        It does not delete events or crash reports that were already sent.
       </p>
       <p>
         Google’s policies and information:
@@ -161,7 +166,7 @@
     <section>
       <h2>5. App functionality</h2>
       <ul>
-        <li><strong>Internet access</strong> — used to send the optional usage statistics in section 3 and, on Android, to load ads and complete a Play purchase. Every puzzle can be played offline.</li>
+        <li><strong>Internet access</strong> — used to send the optional usage statistics and crash reports in section 3 and, on Android, to load ads and complete a Play purchase. Every puzzle can be played offline.</li>
         <li><strong>Rating</strong> — the App may open Google Play’s in-app review dialog after you have finished a few puzzles,
           or when you tap <strong>Rate Offline Puzzles</strong> in Settings. Your rating and review go to Google Play; the App does not see them.</li>
         <li><strong>Sharing</strong> — when you tap <strong>Share</strong> after a daily puzzle, the App passes a short text
@@ -183,7 +188,7 @@
       <p>
         When ads are enabled, Google AdMob may use the Advertising ID as described in section 4.
         We do not operate our own servers for this App, and we do not sell your information.
-        Google processes Firebase Analytics and AdMob data for us as a service provider. Data sent to Google is encrypted in transit.
+        Google processes Firebase Analytics, Firebase Crashlytics, and AdMob data for us as a service provider. Data sent to Google is encrypted in transit.
       </p>
     </section>
 
@@ -201,7 +206,7 @@
       <h2>8. Data retention &amp; security</h2>
       <p>
         Local game data remains on your device until you clear it or uninstall the App.
-        Firebase Analytics data is kept by Google for the retention period set in our Firebase project
+        Firebase Analytics and Crashlytics data is kept by Google for the retention period set in our Firebase project
         and is then deleted automatically.
         We take reasonable steps appropriate for a small mobile game, but no method of transmission
         or storage is 100% secure.
@@ -211,7 +216,7 @@
     <section>
       <h2>9. Your choices</h2>
       <ul>
-        <li>Turn off <strong>Share anonymous usage stats</strong> in the App Settings to stop sending usage events</li>
+        <li>Turn off <strong>Share anonymous usage stats</strong> in the App Settings to stop sending usage events and crash reports</li>
         <li>Turn off sound, music or animations in the App Settings</li>
         <li>Clear local data in Android <strong>Settings &gt; Apps &gt; Offline Puzzles &gt; Storage &gt; Clear storage</strong>, or uninstall the App</li>
         <li>Ask us to delete the usage data already sent from your device. Because there is no account,
@@ -222,7 +227,7 @@
     <section>
       <h2>10. International processing</h2>
       <p>
-        Google may process Firebase Analytics data on servers outside your country,
+        Google may process Firebase Analytics and Crashlytics data on servers outside your country,
         under Google’s own safeguards and data processing terms.
       </p>
     </section>

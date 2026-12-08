@@ -35,9 +35,3 @@ wide range of puzzles from lots of different newspapers and setters.
 you to instantly master this difficult puzzle genre. Solving cryptics takes practice.
 Practice daily if you really want to master them completely, and practice weekly if
 you’re keen to be able to solve them well. As much as I’d love to have you grasp everything in this book rapidly, the reality is, if you’re new to cryptic crosswords, there is a great deal to learn. With practice, and with the help of this book, you can improve — just don’t expect it to be immediate.
-
-After you have known the basics, you can start by trying "Crossword Daily: Word Puzzle" on your smart phone.
-
-<a href='https://play.google.com/store/apps/details?id=com.minikara.crossword.easy.clues&pcampaignid=pcampaignidMKT-Other-global-all-co-prtnr-py-PartBadge-Mar2515-1'><img alt='Get it on Google Play' src='https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png' style="width:30%;" /></a>
-<a href='https://apps.apple.com/app/id1328365094'><img alt='Get it on App Store'
- src='/projects/puyopuyo/App_Store_Badge.svg.png' style="width:30%;" /></a>

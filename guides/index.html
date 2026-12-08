@@ -1,0 +1,7 @@
+---
+layout: studio
+title: Guides and studio posts
+---
+<div class="wrap"><header class="section-top"><h1>Guides &amp; studio posts</h1></header><ul class="guide-list">
+<li><a href="{{ '/beginner.htm' | relative_url }}">Learn riichi mahjong <span aria-hidden="true">→</span></a></li>
+{% for post in site.posts %}<li><a href="{{ post.url | relative_url }}">{{ post.title | escape }} <span aria-hidden="true">→</span></a></li>{% endfor %}</ul></div>

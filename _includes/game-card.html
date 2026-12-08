@@ -1,0 +1,14 @@
+{% assign entry = include.entry %}
+{% assign app_page = site.pages | where: "path", entry.path | first %}
+{% assign card_title = entry.title | default: app_page.title %}
+{% if app_page %}
+<article class="game-card{% if entry.art %} illustrated{% endif %}" data-genre="{{ entry.genre }}" data-platforms="{% if app_page.android-id %}android {% endif %}{% if app_page.ios-id %}ios{% endif %}">
+  <a class="card-link" href="{{ app_page.url | relative_url }}">
+    {% if entry.art %}<img class="card-art" src="{{ entry.art | relative_url }}" alt="{{ entry.alt }}" width="660" height="360" loading="lazy">
+    {% elsif app_page.thumbnail-img %}<img class="mini-icon" src="{{ app_page.thumbnail-img | relative_url }}" alt="" width="58" height="58" loading="lazy">{% endif %}
+    <div class="card-copy"><span class="genre">{{ entry.genre }} game</span><h3>{{ card_title }}</h3></div>
+  </a>
+  <p>{{ entry.pitch | default: app_page.meta-description }}</p>
+  {% if app_page.android-id or app_page.ios-id %}{% include store-links.html app=app_page placement=include.placement %}{% else %}<a href="{{ app_page.url | relative_url }}">Game details →</a>{% endif %}
+</article>
+{% endif %}

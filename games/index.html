@@ -1,0 +1,9 @@
+---
+layout: studio
+title: Games by Pocket Star
+meta-description: Explore Pocket Star word and casual games for Android and iPhone.
+---
+<div class="wrap"><header class="section-top"><h1>Games</h1></header>
+<form class="filters" hidden><label>Genre<select name="genre"><option value="">All genres</option><option>Word</option><option>Casual</option></select></label>
+<label>Platform<select name="platform"><option value="">All platforms</option><option value="android">Android</option><option value="ios">iPhone / iPad</option></select></label><span role="status"></span></form>
+<div class="cards">{% for entry in site.data.games %}{% include game-card.html entry=entry placement="catalog" %}{% endfor %}</div></div>

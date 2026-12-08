@@ -1,0 +1,13 @@
+{% assign daily = site.data.games | first %}
+{% assign daily_page = site.pages | where: "path", daily.path | first %}
+<section class="hero" aria-labelledby="flagship-name">
+  <div class="hero-copy">
+    <div class="game-id"><img src="{{ daily_page.thumbnail-img | relative_url }}" alt="" width="44" height="44"><span>Word game <span class="muted">· Android &amp; iOS</span></span></div>
+    <h1 id="flagship-name">Crossword Daily <span>Word Puzzle</span></h1>
+    <p class="lead">{{ daily.pitch }}</p>
+    {% include store-links.html app=daily_page placement=include.placement %}
+    <p class="facts">{{ daily.facts }}</p>
+    <div class="hero-links"><a href="#try-a-clue">Try one clue ↓</a><a href="{% if include.placement == 'hero' %}{{ daily_page.url | relative_url }}{% endif %}#screenshots">See gameplay →</a></div>
+  </div>
+  <div class="hero-art"><figure class="hero-board"><figcaption><strong>56 Across</strong> Hot spots</figcaption><img src="{{ daily.art | relative_url }}" alt="Crossword Daily gameplay showing OVENS highlighted across the grid for the clue Hot spots." width="840" height="780" fetchpriority="high"></figure></div>
+</section>

@@ -1,0 +1,7 @@
+<section class="gallery" id="screenshots" data-gallery aria-label="Gameplay screenshots">
+  <h2>Inside the game</h2>
+  <div class="slides">{% for shot in include.entry.gallery %}
+    <figure><a href="{{ shot[0] }}"><img src="{{ shot[0] }}" alt="{{ shot[1] | escape }}" loading="lazy" width="360" height="640"></a><figcaption>{{ shot[1] }}</figcaption></figure>
+  {% endfor %}</div>
+  <div class="gallery-controls" hidden><button type="button" data-dir="-1" aria-label="Previous screenshot">← Previous</button><span aria-live="polite"></span><button type="button" data-dir="1" aria-label="Next screenshot">Next →</button></div>
+</section>

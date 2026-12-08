@@ -1,0 +1,21 @@
+---
+layout: studio
+---
+{% assign game = site.data.games | where: "key", page.game-key | first %}
+<div class="wrap">
+{% if page.game-key == 'crossworddaily' %}
+  {% include daily-hero.html placement="game_page" %}
+  {% include crossword-sample.html app=page %}
+{% else %}
+  <header class="product-head"><div><img class="mini-icon" src="{{ page.thumbnail-img | relative_url }}" alt="" width="64" height="64"><h1>{{ game.title }}</h1><p class="lead">{{ game.pitch }}</p>
+  {% include store-links.html app=page placement="game_page" %}<p class="facts">{{ game.facts }}</p>
+  <a href="#screenshots">See gameplay ↓</a></div>
+  <img class="product-art" src="{{ game.art | default: page.thumbnail-img | relative_url }}" alt="{{ game.alt | default: game.title }}"></header>
+{% endif %}
+<div class="game-body"><div class="description">{{ content }}
+{% if page.game-key == 'booksort' %}{% include book-sample.html %}{% endif %}
+<p class="support"><a href="{{ game.privacy | relative_url }}">Privacy policy</a> · <a href="mailto:{{ site.social-network-links.email }}?subject={{ game.title | url_encode }}">Game support</a></p>
+</div>{% include gallery.html entry=game %}</div>
+{% assign sibling = site.data.games | where: "key", game.related | first %}{% assign sibling_page = site.pages | where: "path", sibling.path | first %}
+<aside class="related"><div><h2>What to play next</h2><p>{{ game.reason }}</p></div><a href="{{ sibling_page.url | relative_url }}">{{ sibling.title }} →</a></aside>
+</div>

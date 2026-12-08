@@ -1,0 +1,5 @@
+{% assign app = include.app %}
+<div class="actions">
+  {% if app.android-id %}<a class="store" data-store="Google Play" data-game="{{ app.android-id }}" data-placement="{{ include.placement }}" href="https://play.google.com/store/apps/details?id={{ app.android-id }}&amp;referrer=utm_source%3Dpocketstar%26utm_medium%3Dwebsite%26utm_campaign%3D{{ include.placement }}"><span aria-hidden="true">▶</span> Get it on Google Play</a>{% endif %}
+  {% if app.ios-id %}<a class="store secondary" data-store="App Store" data-game="{{ app.android-id | default: app.ios-id }}" data-placement="{{ include.placement }}" href="https://apps.apple.com/app/id{{ app.ios-id }}">View on App Store</a>{% endif %}
+</div>

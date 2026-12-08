@@ -1,0 +1,6 @@
+<section class="book-demo" data-books hidden>
+  <h2>Finish this shelf in one move</h2><p>Select the shelf with the spare star book, then its destination.</p>
+  <div class="shelves"><button type="button" data-shelf="0" aria-pressed="false"><span class="book-row"><i>◆</i><i>◆</i><i class="star-book" data-spare>★</i></span>Shelf A</button><button type="button" data-shelf="1"><span class="book-row"><i class="star-book">★</i><i class="star-book">★</i></span>Shelf B</button></div>
+  <p role="status"></p>
+  <div data-reward hidden>{% include store-links.html app=page placement="book_complete" %}<button class="reset" type="button">Play again</button></div>
+</section>

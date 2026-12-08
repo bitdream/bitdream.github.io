@@ -1,0 +1,13 @@
+<section id="try-a-clue" class="sample" aria-labelledby="sample-title">
+  <div><h2 id="sample-title">Try one clue</h2><p>Three letters. One crossing word.</p></div>
+  <div class="sample-board">
+    <form data-crossword hidden>
+      <label for="sample-answer"><b>1 Across</b> &nbsp; Star at the center of our solar system (3)</label>
+      <div class="answer-line"><input id="sample-answer" type="text" maxlength="3" autocomplete="off" autocapitalize="characters" spellcheck="false" required aria-label="Three-letter answer to 1 Across"><button>Check answer</button></div>
+      <p role="status" data-feedback></p>
+      <div class="crossing" hidden data-crossing><div aria-label="SUN crosses FUN at the letter U"><span>F</span><b>S</b><b>U</b><b>N</b><span>N</span></div><p><strong>2 Down · FUN</strong><br>What a good puzzle should be.</p></div>
+      <div data-solved hidden>{% include store-links.html app=include.app placement="clue_complete" %}</div>
+    </form>
+    <noscript><p>1 Across · Star at the center of our solar system (3)</p><details><summary>Reveal the answer</summary>SUN</details></noscript>
+  </div>
+</section>

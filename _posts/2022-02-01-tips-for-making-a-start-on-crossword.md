@@ -17,10 +17,3 @@ So, you’ve got your brain, tools, reference books and websites to hand. What n
 * If an answer you’re pencilling in to the grid results in an awkward letter pattern in the crossing-over word, your answer may be wrong, sad to say. For example, not that many words start with X, V doesn’t appear before S within words, and practically no words end with J. This sort of information can help you restrict the possible answers for a clue.
 * If you’re very stuck on a clue, leave it for a while, even overnight. You may be surprised at what your subconscious can do. Often the answer suddenly seems completely obvious, after a break. And remember — this is supposed to be fun! 
 * Crosswords in newspapers often get harder as the week goes on, so make a start with Monday and Tuesday puzzles, and avoid the weekend ones until you’re more proficient.
-
-
-After you have known the basics, you can start by trying "Crossword Daily: Word Puzzle" on your smart phone.
-
-<a href='https://play.google.com/store/apps/details?id=com.minikara.crossword.easy.clues&pcampaignid=pcampaignidMKT-Other-global-all-co-prtnr-py-PartBadge-Mar2515-1'><img alt='Get it on Google Play' src='https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png' style="width:30%;" /></a>
-<a href='https://apps.apple.com/app/id1328365094'><img alt='Get it on App Store'
- src='/projects/puyopuyo/App_Store_Badge.svg.png' style="width:30%;" /></a>

@@ -1,0 +1,18 @@
+---
+common-css:
+  - /assets/css/studio.css
+---
+<!doctype html>
+<html lang="en">
+{% include head.html %}
+<body class="studio">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="mast">
+    <a class="brand" href="{{ '/' | relative_url }}"><span aria-hidden="true">✦</span> Pocket Star</a>
+    <nav aria-label="Main navigation">{% for item in site.navbar-links %}<a href="{{ item[1] | relative_url }}">{{ item[0] }}</a>{% endfor %}</nav>
+  </header>
+  <main id="main">{{ content }}</main>
+  <footer class="studio-foot"><a class="brand" href="{{ '/' | relative_url }}">Pocket Star</a><nav aria-label="Footer navigation"><a href="{{ '/aboutme' | relative_url }}">About the studio</a><a href="mailto:{{ site.social-network-links.email }}">Contact support</a><a href="{{ '/feed.xml' | relative_url }}">RSS</a></nav></footer>
+  <script defer src="{{ '/assets/js/studio.js' | relative_url }}"></script>
+</body>
+</html>

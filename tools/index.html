@@ -1,0 +1,8 @@
+---
+layout: studio
+title: Pocket Star tools
+---
+<div class="wrap"><header class="section-top"><h1>Studio tools</h1></header><ul class="guide-list">
+{% assign tool_paths = 'projects/xshots/index.html,projects/crosswordmaker/wordapp-crosswod-maker.html,projects/crosswordeditor/crosswod-editor.html,projects/notebook/index.html,projects/pix3d/index.html' | split: ',' %}
+{% for path in tool_paths %}{% assign tool = site.pages | where: 'path', path | first %}<li><a href="{{ tool.url | relative_url }}">{{ tool.title }} <span aria-hidden="true">→</span></a></li>{% endfor %}
+</ul></div>

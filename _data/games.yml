@@ -1,0 +1,99 @@
+# In display order. Store identifiers and canonical URLs come from each Jekyll page.
+- key: crossworddaily
+  path: projects/crossworddaily/index.html
+  title: "Crossword Daily: Word Puzzle"
+  genre: Word
+  pitch: A quick mini over coffee or a full crossword for later. Download your puzzles and solve offline.
+  art: /projects/crossworddaily/grid.webp
+  alt: The word OVENS highlighted in a Crossword Daily grid.
+  facts: "100K+ downloads on Google Play · Contains ads and in-app purchases"
+  privacy: /privacy_cross.html
+  related: arrowworddaily
+  reason: For a different kind of crossword, follow the clues inside the squares in Arrowword Daily.
+  gallery:
+    - [play.webp, Follow the highlighted answer and use the keyboard to fill the grid.]
+    - [library.webp, Choose a daily mini or settle into a larger crossword.]
+- key: arrowworddaily
+  path: projects/arrowworddaily/index.html
+  title: Arrowword Daily
+  genre: Word
+  pitch: Follow clues inside the grid and fill a mini crossword in a few quiet minutes.
+  art: /assets/games/arrowword.webp
+  alt: A clue inside the grid points to a five-letter answer.
+  facts: "Play offline · No account needed · Contains ads and in-app purchases"
+  privacy: /privacy-arrowword-daily.html
+  related: crossworddaily
+  reason: Want a bigger grid? Choose a full-size puzzle in Crossword Daily.
+  gallery:
+    - [screen/arrow.png, Follow the arrow to fill a word.]
+    - [screen/zoom.png, Zoom in to make the clues bigger.]
+    - [screen/daily.png, Choose a daily grid or work through the levels.]
+    - [screen/hint.png, Reveal a letter when you need a hint.]
+    - [screen/expert.png, Try a larger expert grid.]
+    - [screen/badges.png, Collect badges as you solve.]
+    - [screen/tournament.png, Check your weekly ranking.]
+    - [screen/dark.png, Switch to dark mode for evening play.]
+- key: booksort
+  path: projects/booksort/index.html
+  title: Book Sort
+  genre: Casual
+  pitch: Sort colorful books onto matching shelves in a lantern-lit pixel library.
+  art: /assets/games/booksort.webp
+  alt: A green book moves between two wooden bookshelves.
+  facts: "No account needed · Contains ads and in-app purchases"
+  privacy: /privacy-book-sort.html
+  related: duodrop
+  reason: Like matching colors? Try Duo Drop, where the pieces fall in pairs.
+  gallery:
+    - [screen/1.jpg, Lift books from one shelf and place them on another.]
+    - [screen/0.jpg, Sort by color using the symbols on the book covers.]
+    - [screen/2.jpg, Tap a shelf to select its top books.]
+    - [screen/3.jpg, Keep a spare book on the return cart.]
+    - [screen/4.jpg, Finish near the target move count to earn stars.]
+- key: duodrop
+  path: projects/duodrop/index.html
+  title: Duo Drop
+  genre: Casual
+  pitch: Turn falling pairs of gems and line up four of a color to free the jellies.
+  art: /assets/games/duodrop.webp
+  alt: Paired gems falling into a well of colorful jellies.
+  facts: "Offline play · Contains ads"
+  privacy: /privacy-duo-drop.html
+  related: booksort
+  reason: Take the same eye for color to a quieter puzzle on the shelves of Book Sort.
+  gallery:
+    - [screen/0.jpg, Line up four gems of a color.]
+    - [screen/1.jpg, Set up a chain reaction.]
+    - [screen/2.jpg, Race a computer opponent.]
+    - [screen/3.jpg, Clear your well before your rival.]
+    - [screen/4.jpg, Choose a mode from the home screen.]
+- key: englishcrossword
+  path: projects/englishcrossword/index.html
+  title: English Crossword Puzzles
+  genre: Word
+  pitch: Build your English vocabulary with short clues and a gentle difficulty curve.
+  art: /assets/games/english.webp
+  alt: English crossword grid with the selected word highlighted.
+  privacy: /privacy_ecw.html
+  related: crossworddaily
+  reason: Ready for a fresh challenge? Choose a new puzzle each day in Crossword Daily.
+  gallery:
+    - [screen/0.png, Read the clue and follow the highlighted squares.]
+    - [screen/1.png, Use crossing letters to find an answer.]
+    - [screen/2.png, See your score when the puzzle is complete.]
+    - [screen/3.png, Switch to the bright blue theme.]
+    - [screen/4.png, Move between words with the arrows beside the clue.]
+- {path: projects/cluehaven/index.html, genre: Word}
+- {path: projects/picturecrossword/index.html, genre: Word}
+- {path: projects/ludoattack/index.html, genre: Casual}
+- {path: projects/arrowtrain/index.html, genre: Casual}
+- {path: projects/acrostic/index.html, genre: Word}
+- {path: projects/easycrosswordmc/index.html, genre: Word}
+- {path: projects/easycrossword/easy-crossword.html, genre: Word, title: Easy Crossword for Beginners}
+- {path: projects/minicrossword/index.html, genre: Word}
+- {path: projects/crossle/crossle.html, genre: Word, title: Crossle}
+- {path: projects/wordquest/wordquest.html, genre: Word}
+- {path: projects/combopush/combopush.html, genre: Casual}
+- {path: projects/puyopuyo/puyopuyo.html, genre: Casual}
+- {path: projects/crosswordchinese/crossword-chinese.html, genre: Word}
+- {path: projects/mahjongschool/index.html, genre: Casual}
