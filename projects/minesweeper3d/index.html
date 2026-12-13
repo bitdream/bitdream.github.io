@@ -1,0 +1,89 @@
+---
+layout: page
+title: "Minesweeper Classic: 3D Worlds"
+subtitle: Discover the world beneath
+meta-title: "Minesweeper Classic: 3D Worlds — Pocket Star"
+meta-description: "Play classic Minesweeper on six board sizes. Clear a field to uncover a moving miniature, explore 80 Adventure stages, or unwind with Relax."
+android-id: com.minikara.minesweeper3d
+thumbnail-img: /projects/minesweeper3d/icon512.png
+share-img: /projects/minesweeper3d/1024x500.png
+comments: false
+show-avatar: false
+tags: [minesweeper, puzzle, logic, offline]
+---
+<style>
+.ms { --deep:#102d35; --cream:#fcf1d7; --sea:#73e0bf; --sun:#ffbe70; color:var(--deep); margin:0 0 46px; line-height:1.6 }
+.ms * {box-sizing:border-box}
+.ms h2,.ms h3,.ms p,.ms figure { margin:0; color:inherit }
+.ms img,.ms video {display:block;width:100%;height:auto}
+.ms a {color:#08614f;text-underline-offset:.22em}
+.ms a:focus-visible,.ms video:focus-visible {outline:4px solid #c87d21;outline-offset:4px}
+.ms .ms-banner {border-radius:22px 22px 0 0}
+.ms .ms-intro {background:var(--deep);color:var(--cream);padding:24px 6% 32px;border-radius:0 0 22px 22px}
+.ms .ms-intro p {font-size:clamp(17px,2vw,21px);max-width:58ch}
+.ms .ms-actions {display:flex;align-items:center;flex-wrap:wrap;gap:12px 22px;margin-top:22px}
+.ms .ms-actions a {font-weight:700;color:var(--sea)}
+.ms a.ms-play {background:var(--sea);color:var(--deep);padding:12px 22px;border-radius:12px;text-decoration:none}
+.ms a.ms-play:hover {background:var(--sun)}
+.ms .ms-demo {display:grid;grid-template-columns:minmax(160px,36%) 1fr;gap:6%;align-items:center;margin:48px 0}
+.ms video {border-radius:18px;background:var(--deep);box-shadow:0 12px 26px #102d3533;aspect-ratio:3/5}
+.ms h2 {font-size:clamp(24px,3vw,34px);line-height:1.1;letter-spacing:-.035em;margin-bottom:16px}
+.ms h3 {font-size:19px; font-weight:750;margin:18px 0 5px}
+.ms .ms-scenes {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px 14px;margin:22px 0 36px}
+.ms .ms-scenes img {border-radius:12px;transition:transform .2s ease}
+.ms .ms-scenes a {display:block;border-radius:12px}
+.ms .ms-scenes a:hover img {transform:translateY(-4px)}
+.ms figcaption {font-size:15px;font-weight:700;margin-top:6px}
+.ms .ms-end {padding:24px;background:#eaf6ef;border-radius:18px}
+.ms .ms-end p {font-size:16px}
+@media(max-width:620px){.ms .ms-demo {display:flex;flex-direction:column-reverse;gap:22px;margin:32px 0}.ms video{max-width:280px}.ms .ms-scenes{grid-template-columns:repeat(2,minmax(0,1fr))}.ms .ms-actions{gap:18px}}
+@media(prefers-reduced-motion:reduce){.ms .ms-scenes a:hover img{transform:none}}
+</style>
+<div class="ms">
+  <img class="ms-banner" src="1024x500.png" width="1024" height="500" alt="Minesweeper 3D. A red and white lighthouse casts its beam across a tiny island.">
+  <section class="ms-intro" aria-label="About the game">
+    <p>One safe tile left. Tap it and the board opens like a little music box. Will you find a plane circling overhead or a tiny solar system turning beneath your fingertips?</p>
+    <div class="ms-actions">
+      <a class="ms-play" href="https://play.google.com/store/apps/details?id={{ page.android-id }}">Check Google Play availability</a>
+      <a href="#ms-film">Watch 25 seconds of play ↓</a>
+    </div>
+  </section>
+  <section class="ms-demo" id="ms-film" aria-labelledby="ms-how">
+    <video controls playsinline preload="none" poster="screen/01-classic.png" width="480" height="800" aria-label="Gameplay preview with game sounds" aria-describedby="ms-description">
+      <source src="gameplay.mp4" type="video/mp4">
+      <a href="gameplay.mp4">Open gameplay video</a>
+    </video>
+    <div>
+      <h2 id="ms-how">Start with a single clue.</h2>
+      <p id="ms-description">Tap to uncover a tile. Each number tells you how many mines touch it, even diagonally. Hold to place a flag. Find every safe tile to see the miniature unfold.</p>
+      <h3>From Beginner to Titan</h3>
+      <p>Start with a 9 × 9 field, or take on 180 mines across 768 tiles. Pinch to zoom and drag to inspect a crowded corner.</p>
+      <h3>Time it or take it slow</h3>
+      <p>Race your best time to discover different models. In Relax, the clock disappears and you can take back a mistake.</p>
+      <h3>Bring home a collection</h3>
+      <p>Travel through 80 Adventure stages across four worlds. Turn your finds around in the Museum to see how they work.</p>
+    </div>
+  </section>
+  <section aria-labelledby="ms-gallery">
+    <h2 id="ms-gallery">A closer look</h2>
+    <p>Open any screenshot for the full view.</p>
+    <div class="ms-scenes">
+      <figure><a href="screen/01-classic.png"><img loading="lazy" src="screen/01-classic.png" width="1080" height="1920" alt="Mark the mines on a teal beginner board."></a><figcaption>Classic</figcaption></figure>
+      <figure><a href="screen/02-biplane.png"><img loading="lazy" src="screen/02-biplane.png" width="1080" height="1920" alt="A miniature biplane emerges from the cleared board."></a><figcaption>The reveal</figcaption></figure>
+      <figure><a href="screen/03-museum.png"><img loading="lazy" src="screen/03-museum.png" width="1080" height="1920" alt="Revisit the miniature collection."></a><figcaption>Museum</figcaption></figure>
+      <figure><a href="screen/04-orrery.png"><img loading="lazy" src="screen/04-orrery.png" width="1080" height="1920" alt="Explore a mechanical model of the planets."></a><figcaption>Observatory</figcaption></figure>
+      <figure><a href="screen/05-adventure.png"><img loading="lazy" src="screen/05-adventure.png" width="1080" height="1920" alt="Choose the next stage on the world map."></a><figcaption>Adventure</figcaption></figure>
+      <figure><a href="screen/06-logic.png"><img loading="lazy" src="screen/06-logic.png" width="1080" height="1920" alt="Study the opening clues in a logic puzzle."></a><figcaption>Logic</figcaption></figure>
+      <figure><a href="screen/07-themes.png"><img loading="lazy" src="screen/07-themes.png" width="1080" height="1920" alt="Choose a different palette for the field."></a><figcaption>Themes</figcaption></figure>
+      <figure><a href="screen/08-lesson.png"><img loading="lazy" src="screen/08-lesson.png" width="1080" height="1920" alt="Follow a highlighted clue in the interactive lesson."></a><figcaption>First steps</figcaption></figure>
+    </div>
+  </section>
+  <section class="ms-end">
+    <h2>Play offline, too.</h2>
+    <p>Your field and personal records live on your device. Online leaderboards, ads and purchases need a connection when available. Board finishes are cosmetic.</p>
+    <div class="ms-actions">
+      <a class="ms-play" href="https://play.google.com/store/apps/details?id={{ page.android-id }}">Minesweeper Classic: 3D Worlds on Google Play</a>
+    </div>
+  </section>
+  <p style="margin-top:24px"><a href="/privacy-minesweeper3d.html">Privacy policy</a> · <a href="mailto:xiliangxu@gmail.com?subject=Minesweeper%203D">Contact Pocket Star</a></p>
+</div>
