@@ -1,0 +1,194 @@
+---
+layout: base
+title: "PixiBop: 3D Avatar Maker"
+meta-title: "PixiBop: 3D Avatar Maker — Pocket Star"
+meta-description: "Dress up a pixel avatar, direct a 3D dance and turn your character into eight animated stickers. Watch PixiBop in action and try the reactions."
+android-id: com.minikara.avatarmaker3d
+thumbnail-img: /projects/pixibop/icon512.png
+share-img: /projects/pixibop/1024x500.png
+comments: false
+show-avatar: false
+tags: [avatar, dress up, pixel art, stickers]
+---
+<style>
+  .bop {--ink:#352449;--purple:#6740ce;--line:#e6dafa;max-width:1064px;margin:0 auto;padding:116px 20px 48px;color:var(--ink);font:1.06rem/1.6 "Open Sans",system-ui,sans-serif}
+  .bop * {box-sizing:border-box}
+  .bop img {display:block;height:auto;max-width:100%}
+  .bop .banner {width:100%;border-radius:24px}
+  .bop h1,.bop h2 {margin:0 0 14px;letter-spacing:-.035em;color:var(--ink);font-size:clamp(1.65rem,3vw,2.25rem);font-weight:800;line-height:1.16}
+  .bop h1 {font-size:clamp(2rem,4.6vw,3rem)}
+  .bop p {margin:0 0 1em}
+  .bop a {color:#5a31b4;text-underline-offset:4px}
+  .bop :focus-visible {outline:3px solid #b6246c;outline-offset:3px}
+  .bop .lead-in {max-width:740px;margin:36px auto 48px;text-align:center}
+  .bop .actions,.bop .pick {display:flex;flex-wrap:wrap;gap:12px;justify-content:center;align-items:center}
+  .bop .button,.bop button,.bop .pick a {display:inline-flex;min-height:44px;justify-content:center;align-items:center;border:2px solid var(--line);border-radius:16px;padding:9px 18px;color:#5830a1;background:#fff;font:700 .98rem/1.35 "Open Sans",system-ui,sans-serif;text-decoration:none;cursor:pointer}
+  .bop .primary,.bop .pick a[aria-current] {background:var(--purple);border-color:var(--purple);color:white;box-shadow:0 4px #46288d}
+  .bop .button:hover,.bop button:hover,.bop .pick a:hover {border-color:#a179f6}
+  .bop .lab {display:grid;grid-template-columns:35% 1fr;gap:5%;align-items:center;border-radius:26px;background:linear-gradient(120deg,#ffedf4,#f4ecff);padding:36px 5%}
+  .bop .canvas {text-align:center}
+  .bop .canvas img {width:256px;aspect-ratio:1;margin:0 auto 14px}
+  .bop .pick {justify-content:start;gap:10px}
+  .bop .pick a {min-width:21%;padding:8px 12px}
+  .bop .heading {display:flex;align-items:center;justify-content:space-between;gap:8px;margin:44px 0 14px}
+  .bop .heading h2 {margin:0}
+  .bop .arrows {display:flex;gap:8px}
+  .bop .arrows button {padding:0;width:44px;font-size:1.4rem}
+  .bop .strip {display:flex;gap:16px;scroll-snap-type:x mandatory;overflow-x:auto;scrollbar-color:#bba0fa #f4efff;padding:6px 4px 16px}
+  .bop .strip a {flex:0 0 calc(25% - 12px);scroll-snap-align:start;scroll-margin-left:4px;font-size:.96rem;text-decoration:none;font-weight:bold;text-align:center}
+  .bop .strip img {width:100%;border:1px solid var(--line);border-radius:16px;margin-bottom:8px}
+  .bop .strip a:hover {text-decoration:underline}
+  .bop .info {margin:40px auto 0;max-width:820px}
+  .bop details {border-bottom:1px solid var(--line);padding:16px 0}
+  .bop summary {font-weight:700;cursor:pointer;color:#513497}
+  .bop details p {margin:12px 0 0}
+  .bop .end {margin:28px 0 0;font-weight:700;font-size:.94rem}
+  .bop dialog {padding:8px;background:#fff;border:0;border-radius:20px;max-height:96vh;max-width:94vw;text-align:center;position:fixed;margin:auto;inset:0}
+  .bop dialog::backdrop {background:#1a1130cc}
+  .bop video {display:block;max-width:86vw;width:min(44vh,440px);height:auto;border-radius:14px;aspect-ratio:9/16;background:#31144a;margin-bottom:8px}
+  @media(max-width:760px) {
+    .bop {padding:88px 16px 32px;font-size:1rem}
+    .bop .banner {border-radius:14px}
+    .bop .lab {grid-template-columns:1fr;gap:18px;padding:24px 16px;text-align:center}
+    .bop .pick {justify-content:center;gap:7px}
+    .bop .pick a {flex:1 0 21%;padding:8px 5px;font-size:.88rem}
+    .bop .canvas img {width:184px}
+    .bop .strip a {flex-basis:44%}
+    .bop .lead-in {margin:26px auto 32px}
+    .bop .actions .button {width:100%;max-width:320px}
+  }
+  @media(max-width:420px){.bop .strip a {flex-basis:65%}}
+</style>
+<main class="bop">
+  <img class="banner" src="1024x500.png" alt="Three PixiBop characters with lavender, pink and mint hair on a pastel dance floor" width="1024" height="500" fetchpriority="high">
+  <div class="lead-in">
+    <h1>PixiBop: 3D Avatar Maker</h1>
+    <p>Give your pixel character a signature look, a dance move and a whole set of reactions. Start with a hairstyle, turn your avatar in 3D and see what happens when the beat drops.</p>
+    <div class="actions">
+      <a class="button primary" id="watch" href="gameplay.mp4">▶&nbsp; Watch the trailer · 24s</a>
+      <a class="button" href="https://play.google.com/store/apps/details?id={{ page.android-id }}">Check Google Play availability</a>
+    </div>
+  </div>
+  <dialog id="movie" aria-label="PixiBop trailer">
+    <video controls playsinline preload="none" poster="poster.png" width="540" height="960" src="gameplay.mp4">
+      <track kind="captions" src="gameplay.vtt" srclang="en" label="English">
+    </video>
+    <form method="dialog"><button>Close trailer</button></form>
+  </dialog>
+  <section class="lab" aria-labelledby="reactions">
+    <div class="canvas" aria-live="polite">
+      <img id="reaction" width="256" height="256" src="hi.gif" alt="Hi sticker">
+      <button type="button" id="motion" hidden>Pause animation</button>
+    </div>
+    <div>
+      <h2 id="reactions">One avatar, eight reactions</h2>
+      <p>Pick a mood to see a sticker made in PixiBop. In the app, make the set with your own character, add it to WhatsApp or Telegram, or share a GIF to WeChat.</p>
+      <div class="pick">
+        <a href="hi.gif" aria-current="true">Hi</a>
+        <a href="love.gif">Love</a>
+        <a href="ok.gif">OK</a>
+        <a href="thanks.gif">Thanks</a>
+        <a href="haha.gif">Haha</a>
+        <a href="what.gif">What</a>
+        <a href="sad.gif">Sad</a>
+        <a href="sleep.gif">Sleep</a>
+      </div>
+    </div>
+  </section>
+  <section aria-labelledby="explore">
+    <div class="heading">
+      <h2 id="explore">Inside PixiBop</h2>
+      <div class="arrows">
+        <button type="button" aria-label="Previous screenshot" hidden>←</button>
+        <button type="button" aria-label="Next screenshot" hidden>→</button>
+      </div>
+    </div>
+    <div class="strip" tabindex="0" role="region" aria-label="Swipe for more screenshots or open one at full size">
+      <a href="screen/avatar.png"><img src="screen/avatar.png" alt="A pink-haired avatar waves above hairstyle and color choices." width="864" height="1536" loading="lazy">Choose a look</a>
+      <a href="screen/studio.png"><img src="screen/studio.png" alt="A dancer performs Hip Loop on the Neon stage with lights and music." width="864" height="1536" loading="lazy">Light the stage</a>
+      <a href="screen/stickers.png"><img src="screen/stickers.png" alt="The heart reaction is selected in a set of eight animated stickers." width="864" height="1536" loading="lazy">Make stickers</a>
+      <a href="screen/outfit.png"><img src="screen/outfit.png" alt="An expanded closet shows tops and colors for a mint-haired character." width="864" height="1536" loading="lazy">Mix outfits</a>
+      <a href="screen/motions.png"><img src="screen/motions.png" alt="A purple-haired character performs Paw Pop above the motion library." width="864" height="1536" loading="lazy">Pick a move</a>
+      <a href="screen/camera.png"><img src="screen/camera.png" alt="Camera controls frame a dancer with glasses on the Candy stage." width="864" height="1536" loading="lazy">Frame a shot</a>
+      <a href="screen/pack.png"><img src="screen/pack.png" alt="Snow Parade offers a winter outfit, a snowflake clip and the Glide motion." width="864" height="1536" loading="lazy">Preview a pack</a>
+      <a href="screen/export.png"><img src="screen/export.png" alt="The export menu offers a PNG, GIF, sticker ZIP, MP4 or animated GLB." width="864" height="1536" loading="lazy">Save your work</a>
+    </div>
+  </section>
+  <section class="info" aria-labelledby="faq">
+    <h2 id="faq">Before your first dance</h2>
+    <details open>
+      <summary>What can I make for free?</summary>
+      <p>Mix 805 classic parts, choose from 21 included motions and save characters on your device. Try all four themed packs and Studio Pro before buying. Each pack adds an outfit, hairstyle, accessory and move. The previews above include paid items.</p>
+    </details>
+    <details>
+      <summary>How does Studio work?</summary>
+      <p>Pose your avatar, frame the camera and arrange up to five shots. Put your dancer on the Neon or Candy stage, turn on the music and choose lights, sparkles and notes. The stage effects and music carry over to MP4 video.</p>
+    </details>
+    <details>
+      <summary>Can I use my avatar outside the app?</summary>
+      <p>Save a PNG portrait, GIF loop, set of eight stickers, MP4 video or animated GLB model. Sharing options depend on your device and installed messaging apps.</p>
+      <p>Saving or exporting premium designs requires the matching one-time purchases. Where available, an optional rewarded ad unlocks PNG, GIF and MP4 exports of premium previews for 15 minutes.</p>
+    </details>
+    <div class="actions end"><a href="/privacy-pixibop.html">Privacy policy</a> · <a href="mailto:xiliangxu@gmail.com?subject=PixiBop">Contact Pocket Star</a></div>
+  </section>
+</main>
+<script>
+(() => {
+  const root = document.querySelector('.bop');
+  const dialog = root.querySelector('#movie');
+  const video = dialog.querySelector('video');
+  if (dialog.showModal) {
+    root.querySelector('#watch').onclick = event => {
+      event.preventDefault();
+      dialog.showModal();
+      video.play().catch(() => {});
+    };
+    dialog.onclose = () => { video.pause(); video.currentTime = 0; };
+  }
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const strip = root.querySelector('.strip');
+  root.querySelectorAll('.arrows button').forEach((button, i) => {
+    button.hidden = false;
+    button.onclick = () => {
+      const step = strip.children[1].offsetLeft - strip.children[0].offsetLeft;
+      const last = strip.scrollWidth - strip.clientWidth;
+      let left = strip.scrollLeft + (i ? step : -step);
+      if (i && strip.scrollLeft >= last - 2) left = 0;
+      if (!i && strip.scrollLeft < 2) left = last;
+      strip.scrollTo({left, behavior: reduce ? 'instant' : 'smooth'});
+    };
+  });
+  const image = root.querySelector('#reaction');
+  const toggle = root.querySelector('#motion');
+  const still = document.createElement('canvas');
+  still.width = still.height = 256;
+  let current = root.querySelector('.pick a');
+  let paused = reduce;
+  function update() {
+    toggle.textContent = paused ? 'Play animation' : 'Pause animation';
+    if (!paused) {
+      image.src = current.href;
+    } else if (image.complete && image.naturalWidth && image.src === current.href) {
+      const ctx = still.getContext('2d');
+      ctx.clearRect(0,0,256,256);
+      ctx.drawImage(image,0,0);
+      image.src = still.toDataURL();
+    }
+  }
+  image.onload = () => { if (paused && image.src === current.href) update(); };
+  toggle.hidden = false;
+  toggle.onclick = () => { paused = !paused; update(); };
+  root.querySelectorAll('.pick a').forEach(link => {
+    link.onclick = event => {
+      event.preventDefault();
+      current.removeAttribute('aria-current');
+      current = link;
+      current.setAttribute('aria-current','true');
+      image.alt = current.textContent + ' sticker';
+      image.src = current.href;
+      update();
+    };
+  });
+  update();
+})();
+</script>
